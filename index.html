@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ShopSail — One Platform. Everything You Need to Shop.</title>
+  <meta name="description" content="Discover products, track orders, manage your wishlist, and get the best deals — all in one premium marketplace powered by real data.">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav nav-transparent">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Shop<span style="color:var(--text)">Sail</span></a>
+      <ul class="nav-links">
+        <li><a href="#products">Products</a></li>
+        <li><a href="#categories">Categories</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="/products.html">Shop</a></li>
+      </ul>
+      <div class="nav-ctas">
+        <a href="/products.html" class="btn-outline">Browse</a>
+        <a href="/cart.html" class="btn-primary cart-btn">
+          <i data-lucide="shopping-cart" style="width:16px;height:16px"></i> Cart
+          <span class="badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-video-wrap">
+      <video class="hero-video" autoplay loop muted playsinline>
+        <source src="https://getseesail.com/videos/hero.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    
+    <div class="hero-badge" style="z-index: 1;">✦ &nbsp;Now featuring 200+ product categories</div>
+    <h1 style="z-index: 1;">One Platform.<br><span>Everything You</span> Need to Shop.</h1>
+    <p style="z-index: 1;">Stop jumping between stores. Discover, compare, and buy products across every category — electronics, fashion, beauty, and more — all in one place.</p>
+    <div class="hero-ctas">
+      <a href="/products.html" class="btn-primary btn-large">
+        <i data-lucide="arrow-right" style="width:18px;height:18px"></i> Start Shopping
+      </a>
+      <a href="#products" class="btn-outline btn-large">See Products</a>
+    </div>
+    <div class="hero-stats">
+      <div class="hero-stat"><strong>3,500+</strong><span>Happy Customers</span></div>
+      <div class="hero-stat"><strong>200+</strong><span>Product Categories</span></div>
+      <div class="hero-stat"><strong>4.9★</strong><span>Average Rating</span></div>
+      <div class="hero-stat"><strong>24/7</strong><span>Customer Support</span></div>
+    </div>
+    
+    <!-- LOGOS -->
+    <div class="logos-bar">
+      <div class="marquee-wrapper">
+        <div class="marquee-container">
+          <!-- Original set -->
+          <div class="logos-grid">
+            <span class="logo-badge">mNotify</span>
+            <span class="logo-badge">payaza</span>
+            <span class="logo-badge">harp</span>
+            <span class="logo-badge">infobip</span>
+            <span class="logo-badge">Apple</span>
+            <span class="logo-badge">Samsung</span>
+            <span class="logo-badge">Nike</span>
+            <span class="logo-badge">Sony</span>
+          </div>
+          <!-- Duplicated set for seamless loop -->
+          <div class="logos-grid" aria-hidden="true">
+            <span class="logo-badge">mNotify</span>
+            <span class="logo-badge">payaza</span>
+            <span class="logo-badge">harp</span>
+            <span class="logo-badge">infobip</span>
+            <span class="logo-badge">Apple</span>
+            <span class="logo-badge">Samsung</span>
+            <span class="logo-badge">Nike</span>
+            <span class="logo-badge">Sony</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURES -->
+  <section class="section" style="background:var(--bg)">
+    <div class="section-inner">
+      <span class="section-label">WHY SHOPSAIL</span>
+      <h2 class="section-title">One platform. Everything<br>your shopping needs.</h2>
+      <p class="section-sub">Stop juggling multiple stores and tabs. Manage your entire shopping experience from one place.</p>
+      <div class="features-grid" id="featuresGrid">
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="feature-icon"><i data-lucide="zap" style="width:22px;height:22px"></i></div>
+          <h3>Lightning Fast Search</h3>
+          <p>Find exactly what you need in seconds across thousands of products with smart AI-powered search.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="feature-icon" style="background:#7c3aed"><i data-lucide="shield-check" style="width:22px;height:22px"></i></div>
+          <h3>Secure Checkout</h3>
+          <p>Pay safely with card, mobile money, or Apple Pay. Every transaction is encrypted and protected.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="feature-icon" style="background:#059669"><i data-lucide="bar-chart-2" style="width:22px;height:22px"></i></div>
+          <h3>Smart Price Insights</h3>
+          <p>See exactly when prices drop. Get notified on your favourite items and never miss a deal.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="feature-icon" style="background:#dc2626"><i data-lucide="heart" style="width:22px;height:22px"></i></div>
+          <h3>Wishlist & Saves</h3>
+          <p>Save items for later, create gift lists, and share your wishlist with friends and family.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="feature-icon" style="background:#d97706"><i data-lucide="truck" style="width:22px;height:22px"></i></div>
+          <h3>Fast Delivery</h3>
+          <p>Track your orders in real time. Get same-day delivery in select cities with zero hassle.</p>
+        </div>
+        <div class="feature-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="feature-icon" style="background:#0891b2"><i data-lucide="refresh-ccw" style="width:22px;height:22px"></i></div>
+          <h3>Easy Returns</h3>
+          <p>Changed your mind? Return any item within 30 days, no questions asked.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCT VERTICALS -->
+  <section class="section" id="categories" style="background:var(--bg-subtle)">
+    <div class="section-inner">
+      <span class="section-label">OUR CATEGORIES</span>
+      <h2 class="section-title">One platform.<br>Three powerful verticals.</h2>
+      <p class="section-sub">ShopSail brings together electronics, fashion, and beauty all in one seamless experience.</p>
+      <div class="verticals-grid">
+        <div class="vertical-card">
+          <span class="vertical-badge">TECH & GADGETS</span>
+          <h3>The Electronics Hub</h3>
+          <p>Smartphones, laptops, headphones, and cutting-edge gadgets from the world's best brands. Updated daily.</p>
+          <a href="/products.html?category=smartphones" class="vertical-arrow">
+            <i data-lucide="arrow-right" style="width:18px;height:18px"></i>
+          </a>
+        </div>
+        <div class="vertical-card">
+          <span class="vertical-badge">FASHION & STYLE</span>
+          <h3>Curated Fashion</h3>
+          <p>Premium clothing, shoes, accessories, and watches for men and women. Style made effortless.</p>
+          <a href="/products.html?category=mens-shirts" class="vertical-arrow">
+            <i data-lucide="arrow-right" style="width:18px;height:18px"></i>
+          </a>
+        </div>
+        <div class="vertical-card">
+          <span class="vertical-badge">BEAUTY & WELLNESS</span>
+          <h3>Beauty & Fragrance</h3>
+          <p>Premium skincare, perfumes, makeup, and wellness products. Sourced and verified for authenticity.</p>
+          <a href="/products.html?category=fragrances" class="vertical-arrow">
+            <i data-lucide="arrow-right" style="width:18px;height:18px"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PLATFORM SHOWCASES -->
+  <section class="section">
+    <div class="section-inner">
+      <div class="platform-split">
+        <div data-aos="fade-right">
+          <span class="section-label">ELECTRONICS</span>
+          <h2 class="section-title" style="font-size:2.25rem">All in one platform. Woven into your lifestyle.</h2>
+          <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1rem;">The smartest tech at your fingertips. Browse, compare specs, read reviews, and buy — all without leaving the app.</p>
+          <ul class="platform-list">
+            <li><span class="check-icon">✓</span> Smartphones, tablets & laptops</li>
+            <li><span class="check-icon">✓</span> Audio, accessories & wearables</li>
+            <li><span class="check-icon">✓</span> Real-time price comparison</li>
+            <li><span class="check-icon">✓</span> Authentic warranty on all items</li>
+          </ul>
+        </div>
+        <div class="phone-mockup" data-aos="fade-left">
+          <div class="product-mini-grid" id="techMiniGrid">
+            <div class="loader" style="grid-column:1/-1; margin:2rem auto; width:24px; height:24px; border-width:2px;"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" style="background:var(--bg-subtle)">
+    <div class="section-inner">
+      <div class="platform-split">
+        <div class="phone-mockup" data-aos="fade-right">
+          <div class="product-mini-grid" id="fashionMiniGrid">
+            <div class="loader" style="grid-column:1/-1; margin:2rem auto; width:24px; height:24px; border-width:2px;"></div>
+          </div>
+        </div>
+        <div data-aos="fade-left">
+          <span class="section-label">FASHION</span>
+          <h2 class="section-title" style="font-size:2.25rem">Dress smarter. Shop better.</h2>
+          <p style="color:var(--text-muted); line-height:1.7; margin-bottom:1rem;">From street style to luxury — find exactly what fits your look and budget with our curated fashion collection.</p>
+          <ul class="platform-list">
+            <li><span class="check-icon">✓</span> Men's & Women's collections</li>
+            <li><span class="check-icon">✓</span> Shoes, bags & accessories</li>
+            <li><span class="check-icon">✓</span> Jewellery & watches</li>
+            <li><span class="check-icon">✓</span> Size guides & fit technology</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED PRODUCTS -->
+  <section class="section" id="products">
+    <div class="section-inner">
+      <span class="section-label">FEATURED PRODUCTS</span>
+      <h2 class="section-title">Top picks for you</h2>
+      <p class="section-sub">Handpicked best-sellers across our most popular categories.</p>
+      <div class="products-showcase-grid" id="featuredProducts">
+        <div style="grid-column:1/-1"><div class="loader"></div></div>
+      </div>
+      <div style="text-align:center; margin-top:3rem;">
+        <a href="/products.html" class="btn-primary btn-large">View All Products <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICING -->
+  <section class="section" id="pricing" style="background:var(--bg-subtle); text-align:center;">
+    <div class="section-inner">
+      <span class="section-label">MEMBERSHIP</span>
+      <h2 class="section-title">Simple and Affordable.<br>No hidden costs.</h2>
+      <p class="section-sub" style="margin:0 auto 0;">Shop free or unlock premium perks. Every plan includes fast checkout and order tracking.</p>
+      <div class="pricing-grid">
+        <div class="pricing-card" data-aos="fade-up">
+          <div class="pricing-name">Starter — Free Forever</div>
+          <div class="pricing-price">$0<sub>/mo</sub></div>
+          <p class="pricing-desc">Everything you need to start shopping. No time limit, no card required.</p>
+          <ul class="pricing-features">
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Full product catalog access</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Cart & wishlist</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Order tracking</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Standard shipping rates</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Community support</li>
+          </ul>
+          <a href="/products.html" class="btn-outline" style="width:100%;display:block;text-align:center;padding:0.75rem">Get Started Free</a>
+        </div>
+        <div class="pricing-card featured" data-aos="fade-up" data-aos-delay="100">
+          <div class="pricing-name">ShopSail Pro</div>
+          <div class="pricing-price"><sup>$</sup>9<sub>/mo</sub></div>
+          <p class="pricing-desc">The complete ShopSail experience for power shoppers who want every advantage.</p>
+          <ul class="pricing-features">
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Everything in Starter</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Free express shipping</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Price drop alerts</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Early access to sales</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> AI shopping assistant</li>
+            <li><span class="check-icon" style="width:16px;height:16px;font-size:9px;background:var(--green)">✓</span> Priority support</li>
+          </ul>
+          <a href="/products.html" class="btn-primary" style="width:100%;display:flex;justify-content:center;padding:0.75rem">Start Growing Today</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="section">
+    <div class="section-inner">
+      <span class="section-label">CUSTOMER STORIES</span>
+      <h2 class="section-title">Shoppers growing with ShopSail</h2>
+      <div class="testimonials-grid">
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="0">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-quote">"The price comparison feature changed everything. I used to overpay for electronics. Now I always get the best deal — my savings doubled in three months."</p>
+          <div class="testimonial-author">Kwame A.</div>
+          <div class="testimonial-biz">Tech Enthusiast, Accra</div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="100">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-quote">"I never knew which products were actually worth buying until ShopSail. Now I read real reviews, track prices, and shop with confidence every time."</p>
+          <div class="testimonial-author">Mimi O.</div>
+          <div class="testimonial-biz">Fashion Buyer, Lagos</div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="200">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-quote">"We run three household budgets across my family and used to juggle everything separately. ShopSail brings it all together. We caught a huge overcharge in the first week!"</p>
+          <div class="testimonial-author">Ama K.</div>
+          <div class="testimonial-biz">Family Shopper, Kumasi</div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="300">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-quote">"Before ShopSail I had no idea what I was actually spending. Now I can see all my purchases clearly and budget for the things I love."</p>
+          <div class="testimonial-author">Sena T.</div>
+          <div class="testimonial-biz">Beauty Collector, Lomé</div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="400">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-quote">"My cart used to feel overwhelming. Now checkout is seamless. I accept payments from my reseller business and track everything in one dashboard."</p>
+          <div class="testimonial-author">Kofi M.</div>
+          <div class="testimonial-biz">Reseller, Takoradi</div>
+        </div>
+        <div class="testimonial-card" data-aos="fade-up" data-aos-delay="500">
+          <div class="testimonial-rating">★★★★★</div>
+          <p class="testimonial-quote">"We went from one brand to four stores in eight months. ShopSail didn't just help me shop — it helped me understand what my customers actually want."</p>
+          <div class="testimonial-author">Abena F.</div>
+          <div class="testimonial-biz">Boutique Owner, Cape Coast</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <h2>Start shopping smarter today</h2>
+    <p>Join 3,500+ shoppers across Africa building their lifestyle on ShopSail. Free to start. No card required.</p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="/products.html" class="btn-primary btn-large">Get Started Free <i data-lucide="arrow-right" style="width:16px;height:16px"></i></a>
+      <a href="/products.html" class="btn-outline btn-large" style="color:white;border-color:rgba(255,255,255,0.3)">Browse Products</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <a href="/" class="footer-logo">ShopSail</a>
+          <p class="footer-desc">The all-in-one platform helping shoppers across Africa discover products, track deals, and shop smarter every day.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Products</h4>
+          <a href="/products.html?category=smartphones">Electronics</a>
+          <a href="/products.html?category=mens-shirts">Fashion</a>
+          <a href="/products.html?category=fragrances">Beauty</a>
+          <a href="/products.html?category=furniture">Home & Living</a>
+        </div>
+        <div class="footer-col">
+          <h4>Company</h4>
+          <a href="#">About Us</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+          <a href="#">Blog</a>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <a href="#">Privacy Policy</a>
+          <a href="#">Terms of Use</a>
+          <a href="#">Cookie Policy</a>
+          <a href="#">Contact</a>
+        </div>
+      </div>
+      <hr class="footer-divider">
+      <div class="footer-bottom">
+        <p>© ShopSail 2025. All rights reserved.</p>
+        <p>Built with ❤️ for African shoppers</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script type="module" src="/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop All Products — ShopSail</title>
+  <link rel="stylesheet" href="/style.css">
+  <style>
+    .shop-layout { display: grid; grid-template-columns: 260px 1fr; gap: 3rem; max-width: 1200px; margin: 0 auto; padding: 2rem; }
+    @media(max-width:900px) { .shop-layout { grid-template-columns: 1fr; } .sidebar { display: none; } }
+    .sidebar { position: sticky; top: 90px; height: fit-content; }
+    .sidebar-section { margin-bottom: 2rem; }
+    .sidebar-title { font-size: 0.75rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.1em; color: var(--text-muted); margin-bottom: 1rem; }
+    .sidebar-cat { display: flex; align-items: center; justify-content: space-between; padding: 0.5rem 0.75rem; border-radius: 8px; cursor: pointer; font-size: 0.875rem; font-weight: 500; transition: all 0.2s; text-decoration: none; color: var(--text); }
+    .sidebar-cat:hover, .sidebar-cat.active { background: #eff6ff; color: var(--primary); }
+    .search-bar { display: flex; align-items: center; gap: 0.5rem; border: 1.5px solid var(--border); border-radius: 10px; padding: 0.625rem 1rem; background: white; }
+    .search-bar input { border: none; outline: none; font-size: 0.9rem; width: 100%; font-family: inherit; }
+    .toolbar { display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem; flex-wrap: wrap; gap: 1rem; }
+    .result-count { font-size: 0.875rem; color: var(--text-muted); }
+    select.sort-select { padding: 0.5rem 1rem; border: 1.5px solid var(--border); border-radius: 8px; font-size: 0.875rem; outline: none; background: white; font-family: inherit; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">Shop<span style="color:var(--text)">Sail</span></a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/products.html" style="color:var(--primary)">Shop</a></li>
+        <li><a href="/#pricing">Pricing</a></li>
+      </ul>
+      <div class="nav-ctas">
+        <a href="/cart.html" class="btn-primary cart-btn">
+          <i data-lucide="shopping-cart" style="width:16px;height:16px"></i> Cart
+          <span class="badge" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <div style="padding-top:5rem;">
+    <div style="background:var(--bg-subtle); border-bottom:1px solid var(--border); padding:2rem;">
+      <div style="max-width:1200px; margin:0 auto; padding:0 2rem;">
+        <h1 style="font-size:1.75rem; font-weight:800; margin-bottom:0.25rem;">All Products</h1>
+        <p style="color:var(--text-muted); font-size:0.9rem;">Browse our full catalog — electronics, fashion, beauty, and more.</p>
+      </div>
+    </div>
+
+    <div class="shop-layout">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="sidebar-section">
+          <div class="search-bar">
+            <i data-lucide="search" style="width:16px;height:16px;color:var(--text-muted);flex-shrink:0"></i>
+            <input type="text" id="searchInput" placeholder="Search products...">
+          </div>
+        </div>
+        <div class="sidebar-section">
+          <div class="sidebar-title">Categories</div>
+          <div id="catList"></div>
+        </div>
+      </aside>
+
+      <!-- PRODUCT AREA -->
+      <div>
+        <div class="toolbar">
+          <span class="result-count" id="resultCount">Loading...</span>
+          <select class="sort-select" id="sortSelect">
+            <option value="">Sort: Default</option>
+            <option value="price-asc">Price: Low to High</option>
+            <option value="price-desc">Price: High to Low</option>
+            <option value="rating">Top Rated</option>
+          </select>
+        </div>
+        <div class="products-showcase-grid" id="productGrid" style="grid-template-columns:repeat(3,1fr)">
+          <div style="grid-column:1/-1"><div class="loader"></div></div>
+        </div>
+        <div style="text-align:center; margin-top:3rem;">
+          <button id="loadMore" class="btn-primary" style="display:none; padding:0.75rem 2rem;">Load More</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <script type="module" src="/products.js"></script>
+</body>
+</html>
